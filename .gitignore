@@ -13,6 +13,8 @@ test/fixtures/msg/
 # Files that local agent tooling writes into this checkout; not part of the project.
 # This block is rewritten automatically, so edits inside it are discarded.
 /.claude/settings.local.json
+/.codex/
+/.hermes.md
 /AGENTS.md
 /CLAUDE.md
 # <<< local agent entrypoints <<<
